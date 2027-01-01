@@ -1,8 +1,8 @@
 # pidrum-sounds
 
-ラズパイで動く電子ドラムの音源「PiDrum」で使う楽器、102個です。公開されているドラムの録音をもとに作りました（合計 1.94 GB）。
+ラズパイで動く電子ドラムの音源「PiDrum」で使う楽器、161個です。公開されているドラムの録音をもとに作りました（合計 3.00 GB）。
 
-102 drum instruments for PiDrum, a drum module that runs on a Raspberry Pi. They are built from openly licensed recordings.
+161 drum instruments for PiDrum, a drum module that runs on a Raspberry Pi. They are built from openly licensed recordings.
 
 ## 中身 / Contents
 
@@ -20,17 +20,24 @@ The license differs from file to file. See [SOUNDS.md](SOUNDS.md) or the `LICENS
 
 | 元の録音 / Source | 作者 / Author | ライセンス / License |
 | --- | --- | --- |
+| [CrocellKit](https://drumgizmo.org/wiki/doku.php?id=kits:crocellkit) | Lars Muldjord / DrumGizmo.org（ステレオへの混ぜ: RiffForge） | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [DRSKit](https://github.com/sfzinstruments/DrumGizmo.DRSKit) | DrumGizmo / DRSDrums | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [MuldjordKit](https://github.com/sfzinstruments/DrumGizmo.MuldjordKit) | Lars Muldjord / DrumGizmo | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Naked Drums](https://github.com/sfzinstruments/WilkinsonAudio.NakedDrums) | Wilkinson Audio | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [The Aasimonster](https://drumgizmo.org/wiki/doku.php?id=kits:the_aasimonster) | DrumGizmo.org（ステレオへの混ぜ: RiffForge） | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [The Black Freitag Rock and Metal Kit](https://musical-artifacts.com/artifacts/7379) | The Maledict (Karl Freitag, Joel Taylor, Ian McLean) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Big Rusty Drums](https://github.com/sfzinstruments/karoryfer.big-rusty-drums) | Karoryfer Samples | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Frankensnare](https://github.com/sfzinstruments/karoryfer.frankensnare) | Karoryfer Samples | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Gogodze Phu Vol II](https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii) | Karoryfer Samples | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Swirly Drums](https://github.com/sfzinstruments/karoryfer.swirly-drums) | Karoryfer Samples | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [The Hat With The Phat](https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat) | Karoryfer Samples | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Unruly Drums](https://github.com/sfzinstruments/karoryfer.unruly-drums) | Karoryfer Samples | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) | Versilian Studios | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Virtuosity Drums](https://github.com/sfzinstruments/virtuosity_drums) | Versilian Studios | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [SM Drums](https://github.com/sfzinstruments/SMDrums) | Scott McLean, Tod Stillwell, Suleiman Ali | パブリックドメイン / Public domain |
 | [Tchimera Drum Kit](https://github.com/michaelwillis/tchimera-drum-kit) | Vincent "Tchackpoum" Sermone | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+DRSKit、MuldjordKit、CrocellKit、The Aasimonster: Drum samples provided by DrumGizmo.org
 
 **変えた所 / Changes made:** マイクの混ぜ方、音量、余韻を変え、録音にない強さの音を計算で補いました。
 Microphones were mixed, levels and decays were changed, and the steps between recorded strengths were filled in by calculation.
